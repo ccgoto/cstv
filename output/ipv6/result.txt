@@ -1,11 +1,15 @@
 🕘️更新时间,#genre#
-2026-12-07 07:38:35,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
+2026-12-07 12:44:01,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796616331-adc72bdd55ba51ff1d0ef890c1bb1270-0-b40b89238f97721407fab26cedf7c193$订阅源
 
 📺央视频道,#genre#
 
 📡卫视频道,#genre#
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796616331-adc72bdd55ba51ff1d0ef890c1bb1270-0-b40b89238f97721407fab26cedf7c193$订阅源
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796616331-adc72bdd55ba51ff1d0ef890c1bb1270-0-b40b89238f97721407fab26cedf7c193$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=707ddcca8f540171dcd36b7d096727e2&wsTime=1796630621$订阅源
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=707ddcca8f540171dcd36b7d096727e2&wsTime=1796630621$订阅源
 
 🎬电影频道,#genre#
 
