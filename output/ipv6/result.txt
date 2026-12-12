@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-12 14:00:36,http://go.kdsvip.top/ysp/cctv4$订阅源
+2026-12-13 06:31:29,http://go.kdsvip.top/ysp/cctv4$订阅源
 
 📺央视频道,#genre#
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
@@ -13,6 +13,8 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797113126-b24d1432fea97df278d5a1ec5ba0c1d4-0-b8e5ba3614821cf2f835eec14440268a$订阅源
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797113126-b24d1432fea97df278d5a1ec5ba0c1d4-0-b8e5ba3614821cf2f835eec14440268a$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
@@ -27,6 +29,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 海南卫视,https://hainaniptv.pages.dev/play?id=13$订阅源
 海南卫视,https://hainaniptv.pages.dev/play?id=13$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=6f6780361d0134bb83cf9ad80f22ccc9&wsTime=1797127413$订阅源
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=6f6780361d0134bb83cf9ad80f22ccc9&wsTime=1797127413$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws$订阅源
