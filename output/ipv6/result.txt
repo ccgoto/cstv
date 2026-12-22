@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-22 03:35:01,http://go.kdsvip.top/ysp/cctv1$订阅源
+2026-12-22 09:57:03,http://go.kdsvip.top/ysp/cctv1$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
@@ -11,6 +11,7 @@ CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
+CCTV-9,http://go.kdsvip.top/ysp/cctv9$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,http://go.kdsvip.top/ysp/cctv14$订阅源
 CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
@@ -18,8 +19,6 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
-浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797879930-1ffd4a999379e25b6382d387b9bf102a-0-786d7cc694595bd48606b51592c1b0ef$订阅源
-浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797879930-1ffd4a999379e25b6382d387b9bf102a-0-786d7cc694595bd48606b51592c1b0ef$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
@@ -35,6 +34,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=3644308f3a745b253f3b46023faf52b0&wsTime=1797915982$订阅源
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=3644308f3a745b253f3b46023faf52b0&wsTime=1797915982$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
@@ -46,6 +47,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
 西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
 西藏卫视,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8$订阅源
@@ -56,5 +59,5 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 🎬电影频道,#genre#
 
 🌊港·澳·台,#genre#
-明珠台,http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn$订阅源
-明珠台,http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn$订阅源
+凤凰香港,http://ktpremium.world:2095/live/80996723/20332/492400.ts$订阅源
+凤凰香港,http://ktpremium.world:2095/live/80996723/20332/492400.ts$订阅源
