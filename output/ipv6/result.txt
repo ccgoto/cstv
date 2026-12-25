@@ -1,11 +1,9 @@
 🕘️更新时间,#genre#
-2026-12-25 09:58:11,http://go.kdsvip.top/ysp/cctv1$订阅源
+2026-12-25 17:14:58,http://go.kdsvip.top/ysp/cctv1$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
 CCTV-5,http://go.kdsvip.top/ysp/cctv5$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
@@ -21,8 +19,8 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798189532-fc6bc2ed430f28a5ff8e0081cc564c2f-0-cadb0e8b879f3fab5196271ac514c74e$订阅源
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798189532-fc6bc2ed430f28a5ff8e0081cc564c2f-0-cadb0e8b879f3fab5196271ac514c74e$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
@@ -36,8 +34,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
-河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=2c8dbd39d5847f31333a7a33caa0681f&wsTime=1798175052$订阅源
-河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=2c8dbd39d5847f31333a7a33caa0681f&wsTime=1798175052$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
@@ -47,10 +43,10 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 山西卫视,http://go.kdsvip.top/ysp/sxiws$订阅源
 陕西卫视,http://go.kdsvip.top/ysp/sxws$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
-三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
-三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
 西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
 西藏卫视,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8$订阅源
