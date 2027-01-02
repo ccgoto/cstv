@@ -1,9 +1,13 @@
 🕘️更新时间,#genre#
-2027-01-02 04:57:55,http://go.kdsvip.top/ysp/cctv1$订阅源
+2027-01-02 10:05:15,http://go.kdsvip.top/ysp/cctv1$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL$订阅源
+CCTV-3,http://www.ikerobot.com:1234/624878271$订阅源
+CCTV-3,http://www.ikerobot.com:1234/624878271$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
 CCTV-5,http://go.kdsvip.top/ysp/cctv5$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
@@ -24,6 +28,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 浙江卫视,http://go.kdsvip.top/ysp/zjws$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798851929-237ccb6104863b85aa22dd238252b488-0-303240810536f42f45d7e503b52bce9b$订阅源
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798851929-237ccb6104863b85aa22dd238252b488-0-303240810536f42f45d7e503b52bce9b$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
@@ -38,8 +44,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
-河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=18864f213b186ddc4f4afd5c3e2779ef&wsTime=1798848252$订阅源
-河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=18864f213b186ddc4f4afd5c3e2779ef&wsTime=1798848252$订阅源
 河南卫视,http://go.kdsvip.top/ysp/henws$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江苏卫视,http://go.kdsvip.top/ysp/jsws$订阅源
